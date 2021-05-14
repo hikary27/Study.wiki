@@ -1,0 +1,4 @@
+https://techsoda.net/windows10-pem-file-permission-settings/
+
+SSH 접속시 권한이 없다는 메세지가 들어오면 파일 - 등록정보에서
+권한 삭제 이후 현재 계정에만 읽기/읽기 전용 추가해서 재시도하면 된다.
